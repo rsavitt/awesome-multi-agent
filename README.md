@@ -111,13 +111,6 @@ This repo contains a set of research papers as well as related information. The 
 
 ## Environment
 
-- **SWARM: System-Wide Assessment of Risk in Multi-agent systems** [[code]](https://github.com/swarm-ai-safety/swarm) [[install]](https://pypi.org/project/swarm-safety/)
-  - A distributional safety simulation framework for studying emergent risks in multi-agent AI systems.
-  - Uses soft (probabilistic) labels instead of binary classifications to measure toxicity, adverse selection, and governance effectiveness.
-  - Built-in agent archetypes (honest, opportunistic, deceptive, adversarial, LLM-backed) and governance levers (taxes, reputation, circuit breakers, audits).
-  - YAML-driven scenarios, parameter sweeps, and full replay support for reproducible multi-agent experiments.
-  - R. Savitt, 2026. MIT License.
-
 
 <!-- - **Neural MMO** [[code]](https://neuralmmo.github.io/build/html/rst/userguide.html)
 - **SMAC** [[code]](https://github.com/oxwhirl/smac)
@@ -197,10 +190,16 @@ This repo contains a set of research papers as well as related information. The 
     <td width="23%">
     <img src="https://vitalab.github.io/article/images/autocurricula/env.png" width="100%"/>
     </td>
+    <td width="23%">
+    <img src="https://github.com/swarm-ai-safety/swarm/raw/main/docs/images/swarm-hero.gif" width="100%"/>
+    </td>
   </tr>
   <tr>
     <th>
     <a href="https://github.com/openai/multi-agent-emergence-environments">Multiagent emergence</a>
+    </th>
+    <th>
+    <a href="https://github.com/swarm-ai-safety/swarm">SWARM</a>
     </th>
 
   </tr>
